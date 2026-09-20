@@ -6,8 +6,6 @@ website:
   title: "The Data Chanalyst"
   navbar:
     left:
-      - href: index.qmd
-        text: Home
       - href: about.qmd
         text: About
       - href: researcher.qmd
@@ -16,19 +14,13 @@ website:
         text: The Artist
       - href: writer.qmd
         text: The Writer
-      - href: publications.qmd
-        text: Publications
-      - href: projects.qmd
-        text: Projects
       
-
 format:
   html:
     theme:
-      - vapor
-      #- quartz
+      - darkly
+      - theme.scss
     css: styles.css
     toc: true
 
 editor: visual
-

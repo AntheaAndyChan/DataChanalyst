@@ -4,49 +4,49 @@
     "href": "researcher.html",
     "title": "Andy the Researcher",
     "section": "",
-    "text": "Sexual Consent practices\n\nlibrary(tidyverse)\n\n── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──\n✔ dplyr     1.2.0     ✔ readr     2.2.0\n✔ forcats   1.0.1     ✔ stringr   1.6.0\n✔ ggplot2   4.0.2     ✔ tibble    3.3.1\n✔ lubridate 1.9.5     ✔ tidyr     1.3.2\n✔ purrr     1.2.1     \n── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──\n✖ dplyr::filter() masks stats::filter()\n✖ dplyr::lag()    masks stats::lag()\nℹ Use the conflicted package (&lt;http://conflicted.r-lib.org/&gt;) to force all conflicts to become errors\n\nggplot(data = mpg) +   geom_point(mapping = aes(x = displ, y = hwy))\n\n\n\n\n\n\n\n\n\n\n\nNLP\n\n\n\nEmbedded R Shiny App"
+    "text": "Project 1\nConsent Practices\nTools used: SPSS, Excel, R lavaan, NVivo\nAnalyses: Multivariate Analyses, Canonical Correlation Analysis, Stepwise Regression, Thematic Analysis, Mixed Methods\n\n\nProject 2\nIncelExit\nTools used: Python (NLTK, PRAW), LIWC\nAnalyses: NLP, Web Scraping, Reddit, Machine Learning\n\n\nProject 3\nEmbedded R Shiny App\n\n\n\n\n\n\n\n\n\n\n\nDemo\n\n\n\n\n\n\nAndy\n\n\nApr 2, 2026\n\n\n\n\n\n\n\n\n\n\n\nDemo\n\n\n\n\n\n\nAndy\n\n\nApr 2, 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "researcher.html#project-1",
     "href": "researcher.html#project-1",
     "title": "Andy the Researcher",
     "section": "",
-    "text": "Sexual Consent practices\n\nlibrary(tidyverse)\n\n── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──\n✔ dplyr     1.2.0     ✔ readr     2.2.0\n✔ forcats   1.0.1     ✔ stringr   1.6.0\n✔ ggplot2   4.0.2     ✔ tibble    3.3.1\n✔ lubridate 1.9.5     ✔ tidyr     1.3.2\n✔ purrr     1.2.1     \n── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──\n✖ dplyr::filter() masks stats::filter()\n✖ dplyr::lag()    masks stats::lag()\nℹ Use the conflicted package (&lt;http://conflicted.r-lib.org/&gt;) to force all conflicts to become errors\n\nggplot(data = mpg) +   geom_point(mapping = aes(x = displ, y = hwy))"
+    "text": "Consent Practices\n\nlibrary(tidyverse)\n\n── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──\n✔ dplyr     1.2.1     ✔ readr     2.2.0\n✔ forcats   1.0.1     ✔ stringr   1.6.0\n✔ ggplot2   4.0.3     ✔ tibble    3.3.1\n✔ lubridate 1.9.5     ✔ tidyr     1.3.2\n✔ purrr     1.2.2     \n── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──\n✖ dplyr::filter() masks stats::filter()\n✖ dplyr::lag()    masks stats::lag()\nℹ Use the conflicted package (&lt;http://conflicted.r-lib.org/&gt;) to force all conflicts to become errors\n\nggplot(data = mpg) +   geom_point(mapping = aes(x = displ, y = hwy))"
   },
   {
     "objectID": "researcher.html#project-2",
     "href": "researcher.html#project-2",
     "title": "Andy the Researcher",
-    "section": "",
-    "text": "NLP"
+    "section": "Project 2",
+    "text": "Project 2\nNLP"
   },
   {
     "objectID": "researcher.html#project-3",
     "href": "researcher.html#project-3",
     "title": "Andy the Researcher",
-    "section": "",
-    "text": "Embedded R Shiny App"
+    "section": "Project 3",
+    "text": "Project 3\nEmbedded R Shiny App"
   },
   {
     "objectID": "artist.html",
     "href": "artist.html",
     "title": "Andy the Artist",
     "section": "",
-    "text": "My Work"
+    "text": "My Work\n\n\n\nA Lovely Image"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "DataChanalyst",
     "section": "",
-    "text": "I am a lifelong painter and artist, having dabbled in mediums both digital and traditional. I use Procreate on the iPad, oil paint and watercolor, or just my sketchbook and a pencil. I visually bring to life the fantasy worlds that reside in my head.\nI’m a researcher and data analyst with 8+ years of experience turning complex survey and behavioral data into insights that inform organizational decision-making. My work sits at the intersection of rigorous statistical methods and human-centered research questions.\nI blog about social issues, online trends, and the academic research rabbit holes I fall down. I am also working on an epic 6-part fantasy series on my spare time.\n\n\nTo do: build gallery\nTo do: link to project gallery, rmarkdown files\nTo do: link to blog"
+    "text": "I am a lifelong painter and artist, having dabbled in mediums both digital and traditional. I use Procreate on the iPad, oil paint and watercolor, or just my sketchbook and a pencil. I visually bring to life the fantasy worlds that reside in my head.\nI’m a researcher and data analyst with 8+ years of experience turning complex survey and behavioral data into insights that inform organizational decision-making. My work sits at the intersection of rigorous statistical methods and human-centered research questions.\nI blog about social issues, online trends, and the academic research rabbit holes I fall down. I am also working on an epic 6-part fantasy series."
   },
   {
     "objectID": "index.html#senior-research-manager-at-the-global-lab-at-coqual",
     "href": "index.html#senior-research-manager-at-the-global-lab-at-coqual",
     "title": "DataChanalyst",
     "section": "",
-    "text": "I am a lifelong painter and artist, having dabbled in mediums both digital and traditional. I use Procreate on the iPad, oil paint and watercolor, or just my sketchbook and a pencil. I visually bring to life the fantasy worlds that reside in my head.\nI’m a researcher and data analyst with 8+ years of experience turning complex survey and behavioral data into insights that inform organizational decision-making. My work sits at the intersection of rigorous statistical methods and human-centered research questions.\nI blog about social issues, online trends, and the academic research rabbit holes I fall down. I am also working on an epic 6-part fantasy series on my spare time.\n\n\nTo do: build gallery\nTo do: link to project gallery, rmarkdown files\nTo do: link to blog"
+    "text": "I am a lifelong painter and artist, having dabbled in mediums both digital and traditional. I use Procreate on the iPad, oil paint and watercolor, or just my sketchbook and a pencil. I visually bring to life the fantasy worlds that reside in my head.\nI’m a researcher and data analyst with 8+ years of experience turning complex survey and behavioral data into insights that inform organizational decision-making. My work sits at the intersection of rigorous statistical methods and human-centered research questions.\nI blog about social issues, online trends, and the academic research rabbit holes I fall down. I am also working on an epic 6-part fantasy series.\n\n\nTo do: build gallery\nTo do: link to project gallery, rmarkdown files\nTo do: link to blog"
   },
   {
     "objectID": "publications.html",
@@ -79,16 +79,16 @@
   {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "About",
+    "title": "About Me",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "I am a researcher, an artist, a (hopeful) author, and a Tolkien nerd. I was the Research Manager at Coqual, a nonprofit thinktank studying DEI in corporations. I graduated from Teachers College, Columbia University with an M.A. in Clinical Psychology and from New York University with a B.S. in Applied Psychology. \nMy passion is in applying research to issues related to social justice and healing. I was a research assistant on a sex positive and justice-oriented research teams in Columbia University and New York University."
   },
   {
     "objectID": "projects.html",
     "href": "projects.html",
-    "title": "Andy the Researcher",
+    "title": "Andy, the Researcher",
     "section": "",
-    "text": "Demo\n\n\n\n\n\n\nAndy\n\n\nApr 2, 2026\n\n\n\n\n\n\nNo matching items"
+    "text": "Demo\n\n\n\n\n\n\nAndy\n\n\nApr 2, 2026\n\n\n\n\n\n\n\n\n\n\n\nDemo\n\n\n\n\n\n\nAndy\n\n\nApr 2, 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "projects.html#project-1",
@@ -144,7 +144,7 @@
     "href": "projects/Markdown Page.html",
     "title": "Demo",
     "section": "",
-    "text": "This is an R Markdown document. Markdown is a simple formatting syntax for authoring HTML, PDF, and MS Word documents. For more details on using R Markdown see http://rmarkdown.rstudio.com.\nWhen you click the Knit button a document will be generated that includes both content as well as the output of any embedded R code chunks within the document. You can embed an R code chunk like this:\n\nsummary(cars)\n\n     speed           dist       \n Min.   : 4.0   Min.   :  2.00  \n 1st Qu.:12.0   1st Qu.: 26.00  \n Median :15.0   Median : 36.00  \n Mean   :15.4   Mean   : 42.98  \n 3rd Qu.:19.0   3rd Qu.: 56.00  \n Max.   :25.0   Max.   :120.00"
+    "text": "Consent Practices\nTools used: SPSS, Excel, R lavaan, NVivo\nAnalyses: Multivariate Analyses, Canonical Correlation Analysis, Stepwise Regression, Thematic Analysis, Mixed Methods\n\nsummary(cars)\n\n     speed           dist       \n Min.   : 4.0   Min.   :  2.00  \n 1st Qu.:12.0   1st Qu.: 26.00  \n Median :15.0   Median : 36.00  \n Mean   :15.4   Mean   : 42.98  \n 3rd Qu.:19.0   3rd Qu.: 56.00  \n Max.   :25.0   Max.   :120.00"
   },
   {
     "objectID": "projects/Markdown Page.html#r-markdown",
@@ -205,9 +205,9 @@
   {
     "objectID": "writer.html",
     "href": "writer.html",
-    "title": "Andy the Writer",
+    "title": "Andy, the Writer",
     "section": "",
-    "text": "On AI\n\n\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "On AI\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nOn AI\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nOn AI\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nOn AI\n\n\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "writer/ai.html",
@@ -215,5 +215,180 @@
     "title": "On AI",
     "section": "",
     "text": "How do I feel about AI?\nIt sucks."
+  },
+  {
+    "objectID": "writer/ai - Copy.html",
+    "href": "writer/ai - Copy.html",
+    "title": "On AI",
+    "section": "",
+    "text": "How do I feel about AI?\nIt sucks."
+  },
+  {
+    "objectID": "writer/ai - Copy (2).html",
+    "href": "writer/ai - Copy (2).html",
+    "title": "On AI",
+    "section": "",
+    "text": "How do I feel about AI?\nIt sucks."
+  },
+  {
+    "objectID": "projects/Markdown Page - Copy.html",
+    "href": "projects/Markdown Page - Copy.html",
+    "title": "Demo",
+    "section": "",
+    "text": "This is an R Markdown document. Markdown is a simple formatting syntax for authoring HTML, PDF, and MS Word documents. For more details on using R Markdown see http://rmarkdown.rstudio.com.\nWhen you click the Knit button a document will be generated that includes both content as well as the output of any embedded R code chunks within the document. You can embed an R code chunk like this:\n\nsummary(cars)\n\n     speed           dist       \n Min.   : 4.0   Min.   :  2.00  \n 1st Qu.:12.0   1st Qu.: 26.00  \n Median :15.0   Median : 36.00  \n Mean   :15.4   Mean   : 42.98  \n 3rd Qu.:19.0   3rd Qu.: 56.00  \n Max.   :25.0   Max.   :120.00"
+  },
+  {
+    "objectID": "projects/Markdown Page - Copy.html#r-markdown",
+    "href": "projects/Markdown Page - Copy.html#r-markdown",
+    "title": "Demo",
+    "section": "",
+    "text": "This is an R Markdown document. Markdown is a simple formatting syntax for authoring HTML, PDF, and MS Word documents. For more details on using R Markdown see http://rmarkdown.rstudio.com.\nWhen you click the Knit button a document will be generated that includes both content as well as the output of any embedded R code chunks within the document. You can embed an R code chunk like this:\n\nsummary(cars)\n\n     speed           dist       \n Min.   : 4.0   Min.   :  2.00  \n 1st Qu.:12.0   1st Qu.: 26.00  \n Median :15.0   Median : 36.00  \n Mean   :15.4   Mean   : 42.98  \n 3rd Qu.:19.0   3rd Qu.: 56.00  \n Max.   :25.0   Max.   :120.00"
+  },
+  {
+    "objectID": "projects/Markdown Page - Copy.html#including-plots",
+    "href": "projects/Markdown Page - Copy.html#including-plots",
+    "title": "Demo",
+    "section": "Including Plots",
+    "text": "Including Plots\nYou can also embed plots, for example:\n\n\n\n\n\n\n\n\n\nNote that the echo = FALSE parameter was added to the code chunk to prevent printing of the R code that generated the plot."
+  },
+  {
+    "objectID": "writer/ai - Copy (3).html",
+    "href": "writer/ai - Copy (3).html",
+    "title": "On AI",
+    "section": "",
+    "text": "How do I feel about AI?\nIt sucks."
+  },
+  {
+    "objectID": "about.html#about-me",
+    "href": "about.html#about-me",
+    "title": "About",
+    "section": "",
+    "text": "My name is Andy Chan (she/her/they/them). I am a researcher, an artist, a (hopeful) author, and a Tolkien nerd. I was the Research Manager at Coqual, a nonprofit thinktank studying DEI in corporations. I graduated from Teachers College, Columbia University with an M.A. in Clinical Psychology and from New York University with a B.S. in Applied Psychology. \nMy passion is in applying research to issues related to social justice and healing. I was a research assistant on a sex positive and justice-oriented research teams in Columbia University and New York University."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About Me",
+    "section": "Education",
+    "text": "Education\nMaster of Arts in Clinical Psychology Columbia University – NYC\nBachelor of Science (with Honors) in Applied Psychology; Minor: Sociology New York University – NYC\n\nAdditional Certifications\n·       Tidyverse skills for data science in R – Johns Hopkins University, Coursera\n·       Machine Learning with Python-From Linear Models to Deep Learning – MITx\n·       Probability - The Science of Uncertainty and Data – MITx\n·       Data Analysis in Social Science – MITx\n·       Linear Algebra for Machine Learning – UCSD Extended Studies\n·       Calculus I – UCSD Extended Studies"
+  },
+  {
+    "objectID": "about.html#notable-accomplishments",
+    "href": "about.html#notable-accomplishments",
+    "title": "About Me",
+    "section": "Notable Accomplishments",
+    "text": "Notable Accomplishments\nCreative Writing: NaNoWriMo (National Novel Writing Month) 2017 Completer, 2019 Completer\nPainting; Camino de Santiago 2025 Completer"
+  },
+  {
+    "objectID": "writer/marxism.html",
+    "href": "writer/marxism.html",
+    "title": "On AI",
+    "section": "",
+    "text": "On Marxism and Data Science\n4/21/2021\nThere are benefits that data-driven automation has given to humans, but at what cost? Can we blindly seek value without the aid of a human perspective guided by philosophy? Let’s consider Karl Marx’s writings on capital and machinery. Marx’s Prophecy states that at the breaking point of human misery, a communist revolution will establish a dictatorship of the proletariat. As the market becomes more concentrated and companies absorb others, jobs disappear and a permanently unemployed class is created. \nWorkers bear the costs of increased productivity generated by automation. AI bosses have created anOrwellian work environment in many industries. AI scheduling systems leave workers always on call, always at capital’s disposal. AI overseers identify when workers are “not working”, as the WorkSmart software takes pictures on the workers’ webcam every ten minutes and watches their open applications and keystrokes, causing them to avoid using the bathroom or even taking a break to think. Amazon workers and meat packers are forced to keep up with machines’ inhuman speeds, putting them in danger of fatal or debilitating injury. \nOutside of the workplace, data science is present in our personal lives–particularly social media. Autonomism, a theory based on Marx’s Fragment on Machines, explores how capital relies increasingly on accumulated science and knowledge, and capitalist relations have expanded beyond the workplaceto encompass all social relations. The internet is a machine which extracts value out of individuals’ web activity and content, in exchange for nothing in return from the companies that own the sites and generate “big data” from their users. The individual invests their personality and emotional attachment, but becomes alienated from those. As advertisers pay to access Facebook, the users have become the product. More and more of our lives are being replaced with this privately owned technology. On platforms like Facebook, we must conform to their automated enforcement of their terms of service. Because Facebook has taken the place of public services like the mail, we must ask what rights Facebook has to limit our speech, as Facebook represents private interests.Facebook has censored anti-fascist and anarchist groups, and has conducted emotional manipulation experiments on the site without users’ consent.Meanwhile, the AI industry tends towards monopolization, as billions have been spent on buying companies with AI technologies and on accumulating more data. Unregulated capitalism flows power up the pyramid to an increasingly smaller group of people. Regulations cannot keep up with technology, resulting in an increasingly deregulated landscape. Who profits and how? Philosophers (and data scientists) must ask: Is data labor? How might this labor be repaid? \nPhilosophy can allow data scientists to predict how much of humanity can be replaced by machines in the future. Monism states that humans are composed of inanimate substances and thus machines are capable of taking over every possible human job. Meanwhile, Dualism claims that a soul separates humans from objects and thus, some jobs cannot be replaced as machines cannot replicate empathy, creativity, or critical thinking. Large-scale worker replacement is inevitable, and it is up to us to decide how to respond.\nThere are different viewpoints on what can be done. Proponents of the Free Market argue that as technology causes costs to decrease, consumers will be empowered to spend more on luxuries,driving up demand and creating more jobs. Meanwhile, Neo-Marxists suggest that privately owned means of production must be handed over to“social ownership of machinery, land, and resources”. Data science can allow the creation of a planned economy, allocating resources according to big data analysis and robust feedback loops. Somewhere in the middle, government intervention such as UBI could suffice, asmany countries have adopted socialist policies without becoming communist. \nHow much intervention should the government take? What existing models (such as Norway) could we take inspiration from? What regulations are needed to protect humanity? Can AI be used for good in a free market? These are just a few questions that data scientists must ask, and this is why data science requires the social sciences to predict the human impacts of the technologies they create. To quote Jurassic Park: “Your scientists were so preoccupied with whether they could, they didn’t stop to think if they should.”\nAnthea Chan"
+  },
+  {
+    "objectID": "about.html#software-skills",
+    "href": "about.html#software-skills",
+    "title": "About Me",
+    "section": "Software Skills",
+    "text": "Software Skills\nSPSS ⟡ Stata ⟡ NVivo\nMPLUS\nHLM\nHTML/CSS"
+  },
+  {
+    "objectID": "about.html#programming-languages",
+    "href": "about.html#programming-languages",
+    "title": "About Me",
+    "section": "Programming Languages",
+    "text": "Programming Languages\nR (Markdown, lavaan, tidyverse, survey)\nPython (nltk, numpy, pandas, Jupyter Notebooks)\nSQL"
+  },
+  {
+    "objectID": "about.html#statistical-experience",
+    "href": "about.html#statistical-experience",
+    "title": "About Me",
+    "section": "Statistical Experience",
+    "text": "Statistical Experience\nRegression\nScale Development and Factor Analysis\nK-Means Cluster Analysis\nLinear Mixed Models\nMultivariate Regression \nCanonical Correlation Analysis\nResponse Surface Analysis\nQualitative (CQR, Thematic Analysis)"
+  },
+  {
+    "objectID": "writer/learning.html",
+    "href": "writer/learning.html",
+    "title": "On AI",
+    "section": "",
+    "text": "A Summer of Learning\n7/17/2024\nThere’s something about returning from vacation that leaves you invigorated and ready to start learning again. Maybe it’s the mountain air. Maybe it’s time just sitting on a train, plotting about the future. Maybe I just miss being in school. Whatever it is, I’m in my learning girl era.\nIn June, I finally took a painting course at the Grand Central Atelier (GCA). It’s amazing what a single foundational course taught by a professional will teach you after a lifetime of being self-taught. \nThis July, I am currently taking a Calc I course. I’ve already take Calc 1A through MITx, but waiting around for Calc 1B to become available left me impatient, so I’m taking Calc 1 through the UCSD Extended Studies school. At the same time, I am finally taking a writing course– Science Fiction and Fantasy I at Gotham Writers. I’m hoping this will enable me to write an even stronger second draft of my fantasy novel.\nIn August, I will be taking a drawing course at the GCA.\nIn October, I plan to take a foundational Painting Course through the Florence Classical Arts Academy. I’ve already been accepted into the Mastery program, it’s just a matter of committing to it. \nLastly, I need to figure out what my learning path to Data Science will be. I am trained in research methods, and I can program in both Python and R, so a foundational bootcamp or course would be redundant. I’ve decided that instead of my obsession with going back to school, I’ll develop this portfolio instead! So stay tuned for more."
+  },
+  {
+    "objectID": "writer/newpost.html",
+    "href": "writer/newpost.html",
+    "title": "On AI",
+    "section": "",
+    "text": "How do I feel about AI?\nIt sucks."
+  },
+  {
+    "objectID": "index.html#researcher-artist-writer",
+    "href": "index.html#researcher-artist-writer",
+    "title": "DataChanalyst",
+    "section": "",
+    "text": "I am a lifelong painter and artist, having dabbled in mediums both digital and traditional. I use Procreate on the iPad, oil paint and watercolor, or just my sketchbook and a pencil. I visually bring to life the fantasy worlds that reside in my head.\nI’m a researcher and data analyst with 8+ years of experience turning complex survey and behavioral data into insights that inform organizational decision-making. My work sits at the intersection of rigorous statistical methods and human-centered research questions.\nI blog about social issues, online trends, and the academic research rabbit holes I fall down. I am also working on an epic 6-part fantasy series."
+  },
+  {
+    "objectID": "about.html#im-andy-chan.",
+    "href": "about.html#im-andy-chan.",
+    "title": "About Me",
+    "section": "",
+    "text": "I am a researcher, an artist, a (hopeful) author, and a Tolkien nerd. I was the Research Manager at Coqual, a nonprofit thinktank studying DEI in corporations. I graduated from Teachers College, Columbia University with an M.A. in Clinical Psychology and from New York University with a B.S. in Applied Psychology. \nMy passion is in applying research to issues related to social justice and healing. I was a research assistant on a sex positive and justice-oriented research teams in Columbia University and New York University."
+  },
+  {
+    "objectID": "about.html#section",
+    "href": "about.html#section",
+    "title": "About Me",
+    "section": "2025",
+    "text": "2025\n\nJournal Article\nKim, V., Siracusa, L., Silvert, L., Chan, A., & Brewster, M.E. (2025). “Oh, Are You Just Kinky in Bed?”: Tying Together the Personal, Interpersonal, and Sociocultural Dimensions of BDSM, Journal of Positive Sexuality, 11(1), 34-52.\n\n\nOther Writing\nCoqual. (2025). The Neuroinclusion Imperative: Unlocking Untapped Potential\nCoqual. (2025). Pride Under Pressure: Charting a Course for Global LGBTQ+ Workplace Inclusion.\nChan, A. (2025, June 24). Pride Under Pressure: Notes from a Queer Millennial. Coqual Signals from the Lab."
+  },
+  {
+    "objectID": "about.html#section-1",
+    "href": "about.html#section-1",
+    "title": "About Me",
+    "section": "2024",
+    "text": "2024\n\nJournal Article\n\n\nOther Writing\nCoqual. (2024). More than a Monolith: The Advancement of Hispanic and Latino/a Talent."
+  },
+  {
+    "objectID": "about.html#section-2",
+    "href": "about.html#section-2",
+    "title": "About Me",
+    "section": "2023",
+    "text": "2023\n\nJournal Article\nColeman, P.T. & Chan, A. (2023). Conflict + Anxiety = Turmoil! Introducing a Measure of Conflict Derailers. Negotiation Journal, 39(2), 137-173.\nBrewster, M.E., Motulsky, W., Chan, A., & Berg, E., & Kim, V. (2023). Romantic attachment, LGB minority stress, and mental health. Journal of Gay & Lesbian Social Services, 1-22.\n\n\nOther Writing\nCoqual. (2023). Challenging Norms: A Global Analysis of Gender at Work\nCoqual. (2023). Strangers at Home: The Asian and Asian American Professional Experience.\nCoqual. (2023). Black Equity Index: Tracking commitment to racial equity in the workplace."
+  },
+  {
+    "objectID": "about.html#section-3",
+    "href": "about.html#section-3",
+    "title": "About Me",
+    "section": "2022",
+    "text": "2022\n\nJournal Article\nCook, S. H., Wood, E. P., Chan, A., Rambarran, S., & Aguilera, L. (2022). Race moderates the association between adult attachment avoidance and the cortisol awakening response among young sexual minority men. Psychoneuroendocrinology, 145, 105899.\n\n\nOther Writing\nCoqual. (2022). Being Black in the United Kingdom.\nCoqual. (2022). Equity and Ethnicity at Work: A Global Exploration.\nCoqual. (2022). Black Equity Index: Tracking commitment to racial equity in the workplace."
+  },
+  {
+    "objectID": "about.html#section-4",
+    "href": "about.html#section-4",
+    "title": "About Me",
+    "section": "2021",
+    "text": "2021\n\nJournal Article\nBrewster, M., Velez, B., Sawyer, J., Motulsky, W., Chan, A., & Kim, V. (2021). Family religiosity, support, and psychological well-being for sexual minority atheist individuals. Psychology of Religion and Spirituality, 13(3), 266–275.\n\n\nOther Writing\nBrewster, M., Motulsky, W., & Chan, A. (2021). Intersectional Atheisms: Race, Gender, and Sexuality. In M. Ruse (Author) & S. Bullivant (Ed.), The Cambridge History of Atheism (pp. 1059-1079). Cambridge: Cambridge University Press.\nColeman, P.T., Hughes, C., & Chan, A. (2021, June 9). Lessons from the most politically tolerant places in the US. The Hill.\nChan, A. (2021, May 28). What Can We Learn from the 1%? Methods and Analyses. The Morton Deutsch International Center for Cooperation and Conflict Resolution Blog."
+  },
+  {
+    "objectID": "about.html#section-5",
+    "href": "about.html#section-5",
+    "title": "About Me",
+    "section": "2020",
+    "text": "2020\n\nJournal Article\nXu, S., Chan, A., Lorber, M., & Chase, J.P. (2020). Using security questions to link participants in longitudinal data collection. Prevention Science, 21, 194-202.\nBreslow, A.S., Sandil, R., Brewster, M.E., Parent, M.C., Chan, A., Yucel, A., Bensmiller, N., & Glaeser, E. (2020). Adonis on the apps: Online objectification, self-esteem, and sexual minority men. Psychology of Men & Masculinities, 21(1), 25-35.\n\n\nOther Writing\nChan, A. (2020, May 27). Conflict Anxiety at Home.  The Morton Deutsch International Center for Cooperation and Conflict Resolution Blog.\nColeman, P.T., & Chan, A. (2020, May 26). How to Manage COVID and Conflict in Our Homes and Workplaces. Columbia Climate School’s State of the Planet."
+  },
+  {
+    "objectID": "about.html#section-6",
+    "href": "about.html#section-6",
+    "title": "About Me",
+    "section": "2015",
+    "text": "2015\n\nJournal Article\nChan, A., Alif, A., & Nelson, B.S., (2015). The impact of family and demographic factors on the intergenerational transmission of violence. NYU Applied Psychology Online Publication of Undergraduate Studies, 8. 26-31."
+  },
+  {
+    "objectID": "projects/Markdown Page.html#project-1",
+    "href": "projects/Markdown Page.html#project-1",
+    "title": "Demo",
+    "section": "",
+    "text": "Consent Practices\nTools used: SPSS, Excel, R lavaan, NVivo\nAnalyses: Multivariate Analyses, Canonical Correlation Analysis, Stepwise Regression, Thematic Analysis, Mixed Methods\n\nsummary(cars)\n\n     speed           dist       \n Min.   : 4.0   Min.   :  2.00  \n 1st Qu.:12.0   1st Qu.: 26.00  \n Median :15.0   Median : 36.00  \n Mean   :15.4   Mean   : 42.98  \n 3rd Qu.:19.0   3rd Qu.: 56.00  \n Max.   :25.0   Max.   :120.00"
   }
 ]

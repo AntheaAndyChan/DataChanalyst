@@ -2,6 +2,7 @@
   {
     "listing": "/projects.html",
     "items": [
+      "/projects/Markdown Page - Copy.html",
       "/projects/Markdown Page.html"
     ]
   },
@@ -12,7 +13,17 @@
   {
     "listing": "/writer.html",
     "items": [
-      "/writer/ai.html"
+      "/writer/ai.html",
+      "/writer/learning.html",
+      "/writer/marxism.html",
+      "/writer/newpost.html"
+    ]
+  },
+  {
+    "listing": "/researcher.html",
+    "items": [
+      "/projects/Markdown Page - Copy.html",
+      "/projects/Markdown Page.html"
     ]
   }
 ]

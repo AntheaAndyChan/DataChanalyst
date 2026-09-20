@@ -1,5 +1,5 @@
 ---
-title: "Andy the Writer"
+title: "Andy, the Writer"
 
 listing:
   contents: writer  # <-- the sub-directory with blog content

@@ -1,0 +1,185 @@
+/*-- scss:defaults --*/
+
+// Import a gothic-leaning display font for headings + a clean serif for body text
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap');
+
+// Core palette
+$black:        #0d0a0a;
+$near-black:   #161010;
+$panel:        #1a1212;
+$blood:        #8b0000;
+$blood-bright: #b30000;
+$blood-deep:   #4a0000;
+$parchment:    #e8dede;
+$parchment-dim:#c9b8b8;
+$muted-rose:   #8f6b6b;
+
+// Bootstrap variable overrides
+$body-bg:            $black;
+$body-color:         $parchment;
+$link-color:         $blood-bright;
+$link-color-hover:   #d94a4a;
+
+$navbar-bg:           $near-black;
+$navbar-fg:           $parchment;
+$navbar-hl:           $blood-bright;
+
+$headings-color:      $blood;
+$headings-font-weight: 600;
+
+$font-family-sans-serif: "EB Garamond", Georgia, serif;
+$font-family-monospace:  "Courier New", monospace;
+$headings-font-family:   "Cinzel", "EB Garamond", serif;
+
+$code-color:      #d4a5a5;
+$code-bg:         $panel;
+
+$border-color:    $blood-deep;
+
+$toc-color:            $muted-rose;
+$toc-active-border:    $blood-bright;
+
+$table-border-color:   $blood-deep;
+
+/*-- scss:rules --*/
+
+// ---- Global texture ----
+body {
+  background-color: $black;
+  background-image:
+    radial-gradient(ellipse at top, rgba(139, 0, 0, 0.06), transparent 60%),
+    radial-gradient(ellipse at bottom, rgba(0, 0, 0, 0.4), transparent 70%);
+  background-attachment: fixed;
+}
+
+// ---- Headings ----
+h1, h2, h3, h4 {
+  font-family: $headings-font-family;
+  letter-spacing: 0.03em;
+}
+
+h1.title, #title-block-header h1 {
+  border-bottom: 1px solid $blood-deep;
+  padding-bottom: 0.5rem;
+}
+
+h1, h2 {
+  border-bottom: 1px solid $blood-deep;
+  padding-bottom: 0.3rem;
+}
+
+// small-caps flourish on section headers, gothic-manuscript feel
+h2 {
+  font-variant: small-caps;
+  letter-spacing: 0.08em;
+}
+
+// ---- Links ----
+a {
+  color: $link-color;
+  text-decoration: none;
+  border-bottom: 1px dotted $blood-deep;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+a:hover {
+  color: $link-color-hover;
+  border-bottom-color: $blood-bright;
+}
+
+// ---- Navbar ----
+.navbar {
+  background-color: $navbar-bg !important;
+  border-bottom: 2px solid $blood-deep;
+  box-shadow: 0 2px 12px rgba(139, 0, 0, 0.15);
+}
+
+.navbar-title {
+  font-family: $headings-font-family;
+  color: $parchment !important;
+  letter-spacing: 0.05em;
+}
+
+.navbar-nav .nav-link {
+  color: $parchment-dim !important;
+  border-bottom: none;
+  transition: color 0.15s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: $blood-bright !important;
+}
+
+// ---- Sidebar / "On this page" TOC ----
+#TOC, .sidebar {
+  border-left: 1px solid $blood-deep;
+}
+
+.sidebar nav[role="doc-toc"] ul > li > a {
+  color: $toc-color;
+  border-bottom: none;
+}
+
+.sidebar nav[role="doc-toc"] ul > li > a.active {
+  color: $blood-bright;
+  border-left: 2px solid $blood-bright;
+  padding-left: 0.5rem;
+  margin-left: -0.5rem;
+}
+
+// ---- Code blocks / R console output ----
+pre, code {
+  background-color: $code-bg !important;
+  color: $code-color;
+  border: 1px solid $blood-deep;
+  border-radius: 4px;
+}
+
+pre.sourceCode {
+  border-left: 3px solid $blood;
+}
+
+// R console/output blocks (cell-output) get a slightly darker, quieter treatment
+div.cell-output pre {
+  background-color: $near-black !important;
+  border: 1px solid #2a1a1a;
+  color: $parchment-dim;
+}
+
+// ---- Images / plots ----
+img {
+  border: 1px solid $blood-deep;
+  border-radius: 2px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+}
+
+// ---- Embedded Shiny app frame ----
+iframe {
+  border: 2px solid $blood-deep !important;
+  border-radius: 4px;
+  box-shadow: 0 0 24px rgba(139, 0, 0, 0.12);
+}
+
+// ---- Tables ----
+table {
+  border-color: $blood-deep;
+}
+
+thead {
+  border-bottom: 2px solid $blood;
+}
+
+// ---- Footer ----
+.nav-footer {
+  border-top: 1px solid $blood-deep;
+  color: $parchment-dim;
+}
+
+// ---- Blockquotes, for any epigraphs on the Writer page ----
+blockquote {
+  border-left: 3px solid $blood;
+  color: $parchment-dim;
+  font-style: italic;
+  padding-left: 1rem;
+}

@@ -46,9 +46,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-e13c0762b8f887f3903a986674dc5c21.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
-<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
-<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
-<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -115,6 +112,18 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">The Writer</span></a>
   </li>  
 </ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/anthea-andy-chan/"> <i class="bi bi-linkedin" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/AntheaAndyChan"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
@@ -130,7 +139,8 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#my-work" id="toc-my-work" class="nav-link active" data-scroll-target="#my-work">My Work</a></li>
+  <li><a href="#traditional" id="toc-traditional" class="nav-link active" data-scroll-target="#traditional">Traditional</a></li>
+  <li><a href="#digital" id="toc-digital" class="nav-link" data-scroll-target="#digital">Digital</a></li>
   </ul>
 </nav>
     </div>
@@ -156,14 +166,12 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="my-work" class="level1">
-<h1>My Work</h1>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="./art/mv-1.jpg" class="lightbox" data-gallery="my-gallery" title="A Lovely Image"><img src="./art/mv-1.jpg" class="img-fluid figure-img" alt="A Lovely Image"></a></p>
-<figcaption>A Lovely Image</figcaption>
-</figure>
-</div>
+<section id="traditional" class="level2">
+<h2 class="anchored" data-anchor-id="traditional">Traditional</h2>
+</section>
+<section id="digital" class="level2">
+<h2 class="anchored" data-anchor-id="digital">Digital</h2>
+<p><img src="\art\erik+killian.jpg" class="img-fluid" data-group="my-gallery" alt="Erik and Killian"> <img src="\art\Eruva.jpg" class="img-fluid" data-group="my-gallery" alt="Eruva"> <img src="\art\idril portrait.jpg" class="img-fluid" data-group="my-gallery" alt="Idril"> <img src="\art\grim+kath.jpg" class="img-fluid" data-group="my-gallery" alt="Idril 1"> <img src="\art\horatha.jpg" class="img-fluid" data-group="my-gallery" alt="Horatha"></p>
 
 
 </section>
@@ -570,38 +578,6 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
-<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
-(function() {
-  let previousOnload = window.onload;
-  window.onload = () => {
-    if (previousOnload) {
-      previousOnload();
-    }
-    lightboxQuarto.on('slide_before_load', (data) => {
-      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
-      const href = trigger.getAttribute('href');
-      if (href !== null) {
-        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
-        if (imgEl !== null) {
-          const srcAttr = imgEl.getAttribute("src");
-          if (srcAttr && srcAttr.startsWith("data:")) {
-            slideConfig.href = srcAttr;
-          }
-        }
-      } 
-    });
-  
-    lightboxQuarto.on('slide_after_load', (data) => {
-      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
-      if (window.Quarto?.typesetMath) {
-        window.Quarto.typesetMath(slideNode);
-      }
-    });
-  
-  };
-  
-})();
-          </script>
 
 
 

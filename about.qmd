@@ -2,11 +2,7 @@
 title: "About Me"
 ---
 
-## I'm Andy Chan.
-
-I am a researcher, an artist, a (hopeful) author, and a Tolkien nerd. I was the Research Manager at Coqual, a nonprofit thinktank studying DEI in corporations. I graduated from Teachers College, Columbia University with an M.A. in Clinical Psychology and from New York University with a B.S. in Applied Psychology. 
-
-My passion is in applying research to issues related to social justice and healing. I was a research assistant on a sex positive and justice-oriented research teams in Columbia University and New York University.
+I'm Andy Chan, a researcher, an artist, a (hopeful) author, and a Tolkien nerd. My passion is in applying research to issues related to social justice and healing. I was a research assistant on a sex positive and justice-oriented research teams in Columbia University and New York University.
 
 ## Education
 
@@ -17,6 +13,8 @@ Bachelor of Science (with Honors) in Applied Psychology; Minor: Sociology New Yo
 ### Additional Certifications
 
 ·       [Tidyverse skills for data science in R](https://www.coursera.org/account/accomplishments/specialization/NEE3GYVMB2QN) – Johns Hopkins University, Coursera
+
+·       [Learning Time Series with Intervention](https://courses.edx.org/certificates/6d94d9cfb8164338852466523bb7325f) – MITx
 
 ·       [Machine Learning with Python-From Linear Models to Deep Learning](https://courses.edx.org/certificates/9329947e4e7c42a7a0ba800b0664edc8) – MITx
 
@@ -78,11 +76,7 @@ Coqual. (2025). [*The Neuroinclusion Imperative: Unlocking Untapped Potential*](
 
 Coqual. (2025). [*Pride Under Pressure: Charting a Course for Global LGBTQ+ Workplace Inclusion*](https://coqual.org/reports/pride-under-pressure/)*.*
 
-**Chan, A**. (2025, June 24). [Pride Under Pressure: Notes from a Queer Millennial](https://coqual.org/blog/pride-under-pressure-notes-from-a-queer-millennial/). *Coqual Signals from the Lab.*
-
 ## 2024
-
-### Journal Article
 
 ### Other Writing
 
@@ -128,26 +122,12 @@ Brewster, M., Velez, B., Sawyer, J., Motulsky, W., **Chan, A.,** & Kim, V. (2021
 
 Brewster, M., Motulsky, W., & **Chan, A.** (2021). [Intersectional Atheisms: Race, Gender, and Sexuality](https://www.cambridge.org/core/books/abs/cambridge-history-of-atheism/intersectional-atheisms-race-gender-and-sexuality/004964982E395A2CFD2DF8B44AA4D9CB). In M. Ruse (Author) & S. Bullivant (Ed.), *The Cambridge History of Atheism* (pp. 1059-1079). Cambridge: Cambridge University Press.
 
-Coleman, P.T., Hughes, C., & **Chan, A.** (2021, June 9). [*Lessons from the most politically tolerant places in the US*](https://thehill.com/opinion/campaign/557430-lessons-from-the-most-politically-tolerant-places-in-the-us)*.* The Hill.
-
-**Chan, A.** (2021, May 28). [*What Can We Learn from the 1%? Methods and Analyses.*](https://icccr.tc.columbia.edu/blog/what-can-we-learn-from-the-1-methods-and-analyses/) The Morton Deutsch International Center for Cooperation and Conflict Resolution Blog.
-
 ## 2020
-
-### Journal Article
 
 Xu, S., **Chan, A.,** Lorber, M., & Chase, J.P. (2020). [Using security questions to link participants in longitudinal data collection](https://doi.org/10.1007/s11121-019-01080-8). *Prevention Science, 21*, 194-202*.*
 
 Breslow, A.S., Sandil, R., Brewster, M.E., Parent, M.C., **Chan, A.,** Yucel, A., Bensmiller, N., & Glaeser, E. (2020). [Adonis on the apps: Online objectification, self-esteem, and sexual minority men](http://dx.doi.org/10.1037/men0000202). *Psychology of Men & Masculinities, 21*(1), 25-35.
 
-### Other Writing
-
-**Chan, A.** (2020, May 27). [*Conflict Anxiety at Home*](https://icccr.tc.columbia.edu/blog/conflict-anxiety-at-home-ac-blog/)*.*  The Morton Deutsch International Center for Cooperation and Conflict Resolution Blog.
-
-Coleman, P.T., & **Chan, A.** (2020, May 26). [*How to Manage COVID and Conflict in Our Homes and Workplaces.*](https://news.climate.columbia.edu/2020/05/26/covid-conflict-anxiety-survey/) Columbia Climate School’s State of the Planet.
-
 ## 2015
-
-### Journal Article
 
 **Chan, A.,** Alif, A., & Nelson, B.S., (2015). [The impact of family and demographic factors on the intergenerational transmission of violence.](https://wp.nyu.edu/steinhardt-appsych_opus/the-impact-of-family-and-demographic-factors-on-intergenerational-transmission-of-violence/) *NYU Applied Psychology Online Publication of Undergraduate Studies, 8.* 26-31.

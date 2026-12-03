@@ -6,23 +6,3 @@ listing:
   contents: projects  # <-- the sub-directory with blog content
   type: grid          # <-- my preferred layout type
 ---
-
-# Project 1
-
-Consent Practices
-
-Tools used: SPSS, Excel, R lavaan, NVivo
-
-Analyses: Multivariate Analyses, Canonical Correlation Analysis, Stepwise Regression, Thematic Analysis, Mixed Methods
-
-# Project 2
-
-IncelExit
-
-Tools used: Python (NLTK, PRAW), LIWC
-
-Analyses: NLP, Web Scraping, Reddit, Machine Learning
-
-# Project 3
-
-Embedded R Shiny App

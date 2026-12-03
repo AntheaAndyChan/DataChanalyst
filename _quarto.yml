@@ -14,6 +14,11 @@ website:
         text: The Artist
       - href: writer.qmd
         text: The Writer
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/anthea-andy-chan/
+      - icon: github
+        href: https://github.com/AntheaAndyChan
       
 format:
   html:

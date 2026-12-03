@@ -4,6 +4,4 @@ about:
   template: jolla
 ---
 
-# How do I feel about AI?
-
-It sucks.
+9/20/2026

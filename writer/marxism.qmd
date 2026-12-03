@@ -1,10 +1,8 @@
 ---
-title: "On AI"
+title: "On Marxism and Data Science"
 about:
   template: jolla
 ---
-
-# On Marxism and Data Science
 
 4/21/2021
 

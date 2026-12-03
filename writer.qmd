@@ -1,7 +1,20 @@
 ---
 title: "Andy, the Writer"
-
 listing:
-  contents: writer  # <-- the sub-directory with blog content
-  type: grid          # <-- my preferred layout type
+  contents: writer  
+  type: grid         
 ---
+
+### Other Writing
+
+**Chan, A.** (2026, March 31). [On Being Chinese: To Eat a Culture and Promote it Too](https://coqual.org/blog/on-being-chinese-to-eat-a-culture-and-promote-it-too/). *Coqual Signals from the Lab.*
+
+**Chan, A**. (2025, June 24). [Pride Under Pressure: Notes from a Queer Millennial](https://coqual.org/blog/pride-under-pressure-notes-from-a-queer-millennial/). *Coqual Signals from the Lab.*
+
+Coleman, P.T., Hughes, C., & **Chan, A.** (2021, June 9). [*Lessons from the most politically tolerant places in the US*](https://thehill.com/opinion/campaign/557430-lessons-from-the-most-politically-tolerant-places-in-the-us)*.* The Hill.
+
+**Chan, A.** (2021, May 28). [*What Can We Learn from the 1%? Methods and Analyses.*](https://icccr.tc.columbia.edu/blog/what-can-we-learn-from-the-1-methods-and-analyses/) The Morton Deutsch International Center for Cooperation and Conflict Resolution Blog.
+
+**Chan, A.** (2020, May 27). [*Conflict Anxiety at Home*](https://icccr.tc.columbia.edu/blog/conflict-anxiety-at-home-ac-blog/)*.*  The Morton Deutsch International Center for Cooperation and Conflict Resolution Blog.
+
+Coleman, P.T., & **Chan, A.** (2020, May 26). [*How to Manage COVID and Conflict in Our Homes and Workplaces.*](https://news.climate.columbia.edu/2020/05/26/covid-conflict-anxiety-survey/) Columbia Climate School’s State of the Planet.

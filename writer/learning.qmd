@@ -1,5 +1,5 @@
 ---
-title: "On AI"
+title: "A Summer of Learning"
 about:
   template: jolla
 ---

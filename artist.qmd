@@ -3,6 +3,16 @@ title: "Andy the Artist"
 lightbox: true
 ---
 
-# My Work
+## Traditional
 
-![A Lovely Image](/art/mv-1.jpg){group="my-gallery"}
+## Digital
+
+
+![Erik and Killian](\art\erik+killian.jpg){group="my-gallery"}
+![Eruva](\art\Eruva.jpg){group="my-gallery"}
+![Idril](\art\idril portrait.jpg){group="my-gallery"}
+![Idril 1](\art\grim+kath.jpg){group="my-gallery"}
+![Horatha](\art\horatha.jpg){group="my-gallery"}
+
+
+
